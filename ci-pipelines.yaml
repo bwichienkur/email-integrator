@@ -1,0 +1,35 @@
+trigger:
+  branches:
+    include:
+      - feature/*
+
+pr:
+  branches:
+    include:
+      - development
+      - qa
+      - uat
+
+pool:
+  name: 'Back Office'
+  demands:
+    - Agent.OS -equals Windows_NT
+
+resources:
+  repositories:
+    - repository: PipelineTemplates
+      type: git
+      name: Technology Management/AzurePipelines
+      ref: refs/heads/V2.0
+
+stages:
+- stage: CI_EmailMarketingIntegrator
+  displayName: "CI - EmailMarketingIntegrator"
+  jobs:
+  - template: pipelines/templates/appservice-build.yaml@PipelineTemplates
+    parameters:
+      app: EmailMarketingIntegrator
+      solution: 'EmailMarketingIntegrator\EDDY.IS.EmailMarketingIntegrator.sln'
+      NugetPackageConfig: 'nuget.config'
+      buildConfiguration: 'Release'
+      PublishProfile: 'NonProd'

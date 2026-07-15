@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.6.11828.311 oobstable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EDDY.IS.EmailMarketingIntegrator.API", "EDDY.IS.EmailMarketingIntegrator\EDDY.IS.EmailMarketingIntegrator.API.csproj", "{87EDAAA4-EE0D-4B66-99DE-7DC06086513B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EDDY.IS.EmailMarketingIntegrator.Core", "EDDY.IS.EmailMarketingIntegrator.Core\EDDY.IS.EmailMarketingIntegrator.Core.csproj", "{3B6ED3BB-F326-4FC1-B6D5-9A2289960E9D}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EDDY.IS.EmailMarketingIntegrator.Data", "EDDY.IS.EmailMarketingIntegrator.Data\EDDY.IS.EmailMarketingIntegrator.Data.csproj", "{E36FA428-3ECA-433A-BD55-5025574E6EEE}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EDDY.IS.EmailMarketingIntegrator.Test", "EDDY.IS.EmailMarketingIntegrator.Test\EDDY.IS.EmailMarketingIntegrator.Test.csproj", "{D1782BED-3C22-4AB7-A157-8897CBD2A215}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{87EDAAA4-EE0D-4B66-99DE-7DC06086513B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{87EDAAA4-EE0D-4B66-99DE-7DC06086513B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{87EDAAA4-EE0D-4B66-99DE-7DC06086513B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{87EDAAA4-EE0D-4B66-99DE-7DC06086513B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3B6ED3BB-F326-4FC1-B6D5-9A2289960E9D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B6ED3BB-F326-4FC1-B6D5-9A2289960E9D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B6ED3BB-F326-4FC1-B6D5-9A2289960E9D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3B6ED3BB-F326-4FC1-B6D5-9A2289960E9D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E36FA428-3ECA-433A-BD55-5025574E6EEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E36FA428-3ECA-433A-BD55-5025574E6EEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E36FA428-3ECA-433A-BD55-5025574E6EEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E36FA428-3ECA-433A-BD55-5025574E6EEE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D1782BED-3C22-4AB7-A157-8897CBD2A215}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D1782BED-3C22-4AB7-A157-8897CBD2A215}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D1782BED-3C22-4AB7-A157-8897CBD2A215}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D1782BED-3C22-4AB7-A157-8897CBD2A215}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3DBBC2F5-F340-48EA-9252-47788613A9C3}
+	EndGlobalSection
+EndGlobal
